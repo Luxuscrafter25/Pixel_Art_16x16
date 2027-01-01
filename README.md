@@ -74,7 +74,8 @@ for path in root.glob("*/*.png"):
 Pixel_Art_16x16/
 ├── <subject>/
 │   ├── 0001.png
-│   └── ...
+│   ├── ...
+│   └── 1000.png
 ├── uebersicht/          # overview sheets
 │   └── <subject>.png
 └── README.md
